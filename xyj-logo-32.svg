@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256" role="img" aria-label="XYJ token logo">
+  <defs>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1c38"/>
+      <stop offset="1" stop-color="#143460"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="118" fill="url(#coin)" stroke="#cdd5e0" stroke-width="8"/>
+  <path d="M128 55 191 91 191 164 128 201 65 164 65 91Z" fill="none" stroke="#cdd5e0" stroke-width="5" opacity=".55"/>
+  <rect x="51" y="94" width="154" height="67" rx="14" fill="#0b1c38" opacity=".95"/>
+  <text x="128" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#f5f8fc">XYJ</text>
+</svg>
